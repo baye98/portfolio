@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@theme {
+  --color-midnight: #1f2b66;
+  --color-tahiti: #d5e7f1;
+  
+}
+html {
+  scroll-behavior: smooth;
+}
+@keyframes scale-y-in {
+  0% {
+    transform: scaleY(0);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-scale-y-in {
+  animation: scale-y-in 0.3s ease-out forwards;
+}
+@keyframes fade-slide-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fade-slide-up 0.6s ease-out forwards;
+}
+
+
+
+
